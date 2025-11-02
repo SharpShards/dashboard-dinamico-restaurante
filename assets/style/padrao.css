@@ -1,0 +1,25 @@
+/* Importações */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+/* Variáveis */
+:root{
+    --prin: #D15D11;
+    --fundo: #1A1A1A;
+    --letras: #ECE8E1;
+    --erro: #e21d1d;
+}
+
+/* Configurações */
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+
+    box-sizing: border-box;
+    
+    font-family: 'Nunito', sans-serif;
+}
+
+html{
+    font-size: 62.5%;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="icon" href="assets/icons/logo.svg">
+    <title>Login</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="assets/style/padrao.css">
+    <link rel="stylesheet" href="assets/style/index.css">
+
+    <script src="assets/script/index.js" defer></script>
+</head>
+<body>
+    <main>
+        <img id="imgLogo" src="assets/icons/logo.svg" alt="Logo">
+
+        <h1>Login</h1>
+
+        <fieldset>
+            <div id="dvErro">
+                <p>Email ou senha incorreta.</p>
+            </div>
+
+            <label for="emEmail">Email</label>
+            <input id="emEmail" type="email">
+    
+            <label for="pwSenha">Senha</label>
+            <div id="dvSenha">            
+                <input id="pwSenha" type="password">
+                <img id="imgCadeado" data-status="fechado" src="assets/icons/cadeado_fechado.svg" alt="Cadeado">
+            </div>
+        </fieldset>
+
+        <button>Entrar</button>
+    </main>
+</body>
+</html>

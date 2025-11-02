@@ -1,0 +1,123 @@
+main{
+    display: flex;
+
+    height: 100vh;
+    width: 100vw;
+
+    background-color: var(--fundo);
+
+    padding: 80px;
+
+    flex-direction: column;
+
+    align-items: center;
+}
+
+main #imgLogo{
+    height: 80px;
+
+    margin-bottom: 40px;
+}
+
+main h1{
+    color: var(--letras);
+    font-size: 4rem;
+    font-weight: 400;
+
+    margin-bottom: 20px;
+}
+
+main #dvErro{
+    display: none;
+
+    width: 100%;
+    border: solid 2px var(--erro);
+
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+main #dvErro p{
+    color: var(--erro);
+    font-size: 1.4rem;
+}
+
+main fieldset{
+    display: flex;
+
+    height: fit-content;
+    width: fit-content;
+    
+    border: none;
+
+    flex-direction: column;
+}
+
+main fieldset label{
+    color: var(--letras);
+    font-size: 1.6rem;
+
+    margin-bottom: 10px;
+}
+
+main fieldset input{
+    min-width: 300px;
+
+    background-color: transparent;
+
+    color: var(--letras);
+    font-size: 1.6rem;
+
+    padding: 12px;
+}
+
+main fieldset #emEmail,
+main fieldset #dvSenha{
+    border: solid 2px var(--prin);
+    border-radius: 7px;
+
+    margin-bottom: 30px;
+}
+
+main fieldset #dvSenha{
+    display: flex;
+    
+    height: fit-content;
+
+    align-items: center;
+}
+
+main fieldset #dvSenha #pwSenha{
+    border: none;
+}
+
+main fieldset #dvSenha #imgCadeado{
+    height: 20px;
+    width: 20px;
+
+    margin: 10px;
+}
+
+main fieldset #dvSenha #imgCadeado:hover{
+    cursor: pointer;
+}
+
+main button{
+    width: 120px;
+
+    background-color: var(--prin);
+
+    color: var(--fundo);
+    font-size: 1.8rem;
+    font-weight: 800;
+
+    border: none;
+    border-radius: 50px;
+
+    margin-top: 20px;
+    padding: 12px;
+}
+
+main button:hover{
+    cursor: pointer;
+}
